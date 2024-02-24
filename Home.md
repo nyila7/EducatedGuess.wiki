@@ -7,7 +7,7 @@ Windows
 git clone https://github.com/nyila7/Dusza2023-24.git
 cd Dusza2023-24
 python -m venv venv
-./venv/Scripts/activate
+.\venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
